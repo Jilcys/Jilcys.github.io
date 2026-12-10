@@ -1,122 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CYS</title>
-    <link rel="stylesheet" href="css/styles.css" />
-    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Merriweather&family=Montserrat&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cagin Yarkin Sari: Game Developer</title>
+  <meta name="description" content="Cagin Yarkin Sari, independent game developer and creator of Cpell Forever." />
+  <link rel="icon" href="img/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
-
 <body>
-    <div class="top-container">
-      <div class="heading-text">
-        <h1>I'm Cagin.</h1>
-        <h2>a Self-taught Web Developer & an Agricultural Engineer.</h2>
-      </div>
-        
-    </div>
-    
-    <div class="middle-container">
-        <div class="profile">
-          <img src="img/cys.png" alt="owner">
-          <h2>Hello.</h2>
-          <div class="hello-text">
-            <p>My enthusiast to compute technologies, encouraged me to overcome yet another learning curve about programming
-              after my Agricultural Machinery Engineering background. End of my journey, I believe I'll have a broad and
-              concrete vision about intersecting my both aspect of professions.</p>
-          </div>
-          
-        </div>
-        <hr>
-        <div class="skills">
-          <h2>My Skills.</h2>
-          <div class="skill-row1">
-            <img class="frontend-img" src="img/frontend.png" alt="">
-            <h3>Front-end Development</h3>
-            <div class="frontend-desc">
-                <p>User friendly Design&Experience via;</p>
-                <ul class="frontend-list">
-                    <li>HTML | CSS | Bootstrap</li>
-                    <li>JavaScript</li>
-                    <li>React</li>
-                </ul>
-            </div>
-            
-          </div>
-          <div class="skill-row2">
-            <img class="backend-img" src="img/backend.png" alt="">
-            <h3>Back-end Development</h3>
-            <div class="backend-desc">
-                <p>Solid Server and Data Structure via;</p>
-                <ul class="backend-list">
-                    <li>ExpressJS & NodeJS</li>
-                    <li>MongoDB & Mongoose</li>
-                    <li>Flask</li>
-                    <li>SQLite</li>
-                    
-                </ul>
+  <header class="nav">
+    <a class="logo" href="#top">CYS</a>
+    <nav>
+      <a href="#games">Games</a>
+      <a href="#work">Earlier work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-            </div>
-            
-          </div>
-        </div>
-        <hr>
-        <div class="skills">
-          <h2>My Projects.</h2>
-          <p><a href="https://toomuchsubs.herokuapp.com/">TooMuchSubs</a>: Web application to keep track of your subscriptions.</p>
-          <p>Other projects from courses and personal tryouts.</p>
-          <div class="skill-row1">
-            <img class="frontend-img" src="img/ux-design.png" alt="">
-            <h3>Front-end Projects</h3>
-            <div class="frontend-desc">
-                <ul class="frontend-list">
-                    <li><a href="https://jilbao.github.io/tincat-by-jilbao/">TinCat</a></li>
-                    <li><a href="https://jilbao.github.io/The-Dicee-game/">The Dicee Game</a></li>
-                    <li><a href="https://jilbao.github.io/Drum-kit-by-jilbao/">Drum Kit</a></li>
-                    <li><a href="https://jilbao.github.io/The-Simon-game/">The Simon Game</a></li>
-                </ul>
-            </div>
-            
-          </div>
-          <div class="skill-row2">
-            <img class="backend-img" src="img/data-server.png" alt="">
-            <h3>Back-end Projects</h3>
-            <div class="backend-desc">
-                <ul class="backend-list">
-                    <li><a href="https://jilbaonewsletter.herokuapp.com/"> Basic Newsletter </a> </li>
-                    <li><a href="https://jiltodolist.herokuapp.com/"> Basic To Do List </a> </li>
-                    <li><a href="https://jil-secrets.herokuapp.com/"> Secrets </a> </li>
-                    <li><a href="https://2w2d4-uaaaa-aaaao-aakwa-cai.raw.ic0.app/"> dbank: DeFi DApp for Calculate Compound Interest </a> </li>
-                    <li><a href="https://27zia-ciaaa-aaaao-aakxq-cai.ic0.app/"> Jilbab Coin: Personal token on IC Blockchain </a> </li>
-       
-                </ul>
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Independent game developer</p>
+      <h1>I'm Cagin.<br /><span>I make games.</span></h1>
+      <p class="lead">
+        Engineer by training, web developer by curiosity, game developer by choice.
+        I design, build and ship mobile games on my own.
+      </p>
+      <a class="btn" href="#games">See my games</a>
+    </section>
 
-            </div>
-            
-          </div>
+    <section id="games" class="section">
+      <h2>Games</h2>
+      <article class="card feature">
+        <div class="card-art" aria-hidden="true">CF</div>
+        <div>
+          <h3>Cpell Forever</h3>
+          <p>
+            A calm word puzzle: seven letters, one of them the centre, and every word must use it.
+            Find the pangram, climb from Blank Page to Forever, and tap any word to see its meaning,
+            with over 27,000 definitions built in.
+          </p>
+          <ul class="tags">
+            <li>No timer</li>
+            <li>No accounts</li>
+            <li>No ads or tracking</li>
+            <li>Fully offline</li>
+          </ul>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.cagin.cpellforever">Get it on Google Play</a>
         </div>
-        <hr>
-        <div class="contact-me">
-          <h2>Get In Touch</h2>
-          <p>For any business enquiries, contact me via email: me@jilbao.com or use the link below</p>
-          <a class="btn" href="mailto:me@jilbao.com">CONTACT ME</a>
-        </div>
-      </div>
-      
-      
-      <div class="bottom-container">
-        <a class="footer-link" href="https://www.linkedin.com/in/cagin-yarkin-sari">LinkedIn</a>
-        <a class="footer-link" href="https://twitter.com/">Twitter</a>
-        <a class="footer-link" href="https://www.jilbao.com">Website</a>
-        <p>© 2022 Cagin Yarkin Sari.</p>
-      </div>
-      
+      </article>
+    </section>
+
+    <section id="work" class="section">
+      <h2>Earlier work</h2>
+      <p class="muted">Web and blockchain projects from before I moved into games.</p>
+      <ul class="grid">
+        <li class="card"><a href="https://jilbao.github.io/tincat-by-jilbao/">TinCat</a><span>Front-end</span></li>
+        <li class="card"><a href="https://jilbao.github.io/The-Dicee-game/">The Dicee Game</a><span>Browser game</span></li>
+        <li class="card"><a href="https://jilbao.github.io/Drum-kit-by-jilbao/">Drum Kit</a><span>Browser toy</span></li>
+        <li class="card"><a href="https://jilbao.github.io/The-Simon-game/">The Simon Game</a><span>Browser game</span></li>
+        <li class="card"><a href="https://2w2d4-uaaaa-aaaao-aakwa-cai.raw.ic0.app/">dbank</a><span>DeFi dApp on IC</span></li>
+        <li class="card"><a href="https://27zia-ciaaa-aaaao-aakxq-cai.ic0.app/">Jilbab Coin</a><span>Token on IC</span></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Get in touch</h2>
+      <p>For business enquiries or just to say hi.</p>
+      <a class="btn" href="mailto:me@jilbao.com">me@jilbao.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://www.linkedin.com/in/cagin-yarkin-sari">LinkedIn</a>
+    <p>© <span id="year">2026</span> Cagin Yarkin Sari</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
-
 </html>
