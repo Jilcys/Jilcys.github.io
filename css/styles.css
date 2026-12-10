@@ -56,7 +56,6 @@ h1 span {
 
 .section { padding: 4rem 0; border-top: 1px solid var(--border); }
 h2 { font-size: 2rem; margin: 0 0 1.5rem; }
-.muted { color: var(--muted); margin-top: -1rem; }
 
 .card {
   background: var(--surface);
@@ -83,10 +82,6 @@ h2 { font-size: 2rem; margin: 0 0 1.5rem; }
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
 }
 
-.grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
-.grid a { display: block; font-weight: 500; text-decoration: none; }
-.grid a:hover { color: var(--accent); }
-.grid span { color: var(--muted); font-size: .9rem; }
 
 .contact { text-align: center; }
 .contact p { color: var(--muted); }
