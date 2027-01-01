@@ -70,22 +70,14 @@ h2 { font-size: 2rem; margin: 0 0 1.5rem; }
 .feature .btn { margin-top: 1rem; }
 .tags { list-style: none; padding: 0; margin: .75rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .tags li { font-size: .8rem; padding: .2rem .7rem; border: 1px solid var(--border); border-radius: 999px; color: var(--accent); }
-.card-art {
-  flex: none;
-  width: 96px;
-  height: 96px;
-  border-radius: 20px;
-  display: grid;
-  place-items: center;
-  font-size: 2rem;
-  font-weight: 700;
-  color: var(--bg);
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-}
+.card-art { flex: none; width: 96px; height: 96px; border-radius: 20px; }
 
 
 .contact { text-align: center; }
 .contact p { color: var(--muted); }
+.social { list-style: none; padding: 0; margin: 2rem 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+.social a { display: block; padding: .55rem 1.2rem; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; }
+.social a:hover, .social a:focus-visible { border-color: var(--accent); color: var(--accent); }
 
 footer { display: flex; justify-content: space-between; align-items: center; padding-top: 2rem; padding-bottom: 2rem; border-top: 1px solid var(--border); color: var(--muted); }
 footer a { text-decoration: none; }
